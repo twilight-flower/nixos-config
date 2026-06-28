@@ -1,0 +1,25 @@
+{
+	"editor.inlayHints.enabled": "offUnlessPressed",
+	"editor.insertSpaces": false,
+	"editor.renderWhitespace": "all",
+	"editor.rulers": [
+		80
+	],
+	"editor.wordWrap": "on",
+
+	"files.autoSave": "afterDelay",
+	"files.eol": "\n",
+	"files.insertFinalNewline": true,
+
+	"extensions.autoUpdate": false,
+	"extensions.autoCheckUpdates": false,
+
+	"update.mode": "none",
+
+	"window.zoomLevel": 1.5,
+	"window.zoomPerWindow": false,
+
+	"workbench.editor.enablePreview": false,
+	"workbench.panel.defaultLocation": "right",
+	"workbench.secondarySideBar.defaultVisibility": "hidden",
+}
