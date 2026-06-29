@@ -110,7 +110,7 @@
 
 	# Things I grudgingly might need for dev purposes but don't otherwise super want around
 
-# 	virtualisation.docker.enable = true; # Wiki talks about wrappers around compose, but compose seems already built in with the main package? Might need more testing
+	virtualisation.docker.enable = true; # Wiki talks about wrappers around compose, but compose seems already built in with the main package? Might need more testing
 # 	services.lighttpd.enable = true;
 
 	#############################
@@ -263,9 +263,9 @@
 	#############################
 
 	# Rust
-	# Managed via rustup
-	# Setup: `rustup default stable`
-	# Update: `rustup update`
+	#   Managed via rustup
+	#   Setup: `rustup default stable`
+	#   Update: `rustup update`
 
 	# Waydroid (waydroid) (TODO)
 }
