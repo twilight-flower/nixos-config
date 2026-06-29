@@ -2,18 +2,33 @@
 	appimageTools,
 	fetchurl,
 	lib,
+	makeDesktopItem,
 }:
 
 appimageTools.wrapType1 rec {
 	pname = "grist-desktop";
-	version = "0.3.7";
+	version = "0.3.12";
 
 	src = fetchurl {
 		url = "https://github.com/gristlabs/grist-desktop/releases/download/v${version}/grist-desktop-${version}-linux-x86_64.AppImage";
-		hash = "sha256-WfqnqOubrEQ8Wnx6VltjDYbDzSgtl+5g2rlOeJbqhaE=";
+		hash = "sha256-p111GXd5MkvzVaEXlj+YGrFBZABjgJEIsLrr/BH52p0=";
 	};
 
-	# TODO: give this a decent desktop entry
+	desktop = makeDesktopItem {
+		name = "grist-desktop";
+		desktopName = "Grist Desktop";
+		type = "Application";
+		exec = "grist-desktop";
+		icon = "grist-desktop";
+		comment = "Relational spreadsheet viewer and editor";
+		categories = ["Office"];
+	};
+
+	extraInstallCommands = ''
+		# Minimum viable desktop install, currently missing an icon pending my figuring out how best to give it one
+		mkdir -p $out/share/applications
+		ln -s "${desktop}/share/applications/grist-desktop.desktop" "$out/share/applications/grist-desktop.desktop"
+	'';
 
 	meta = with lib; {
 		description = "Relational spreadsheet viewer and editor";
