@@ -35,11 +35,11 @@
 	#############################
 
 	# Enable SDDM and Plasma
-	services.displayManager.sddm.enable = true;
+	services.displayManager.sddm.enable = true; # There's apparently now a native Plasma fork of SDDM. Try switching to that: `plasma-login-manager` in place of `sddm` here, and... something? (Claude thinks `plasmalogin`) in the wallet unlock line below
 	services.desktopManager.plasma6.enable = true;
 
 	# Automatically unlock KDE Wallet on login
-	security.pam.services.alyssa.kwallet.enable = true;
+	security.pam.services.sddm.kwallet.enable = true;
 
 	# Disable unwanted software installed with Plasma by default
 	environment.plasma6.excludePackages = with pkgs.kdePackages; [
@@ -123,12 +123,12 @@
 		android-tools
 		audacity
 		binary-object-scanner
-		# bitwarden-desktop # Broken as of 2026-06-07, pending upstream Electron update
+		# bitwarden-desktop # Broken as of 2026-06-28, pending upstream Electron update
 		borgbackup
 		calibre
 		cargo-dist
 		cargo-msrv
-		chromium # Currently demands kdewallet auth every launch. Figure out how to automate that.
+		chromium
 		cyanrip
 		discord
 		discordchatexporter-cli
@@ -142,7 +142,7 @@
 		gimp3 # There's also a gimp3-with-plugins version. Differences are unclear.
 		graphviz
 		handbrake
-		heroic
+		# heroic # Some sort of security issue blocking build as of 2026-06-28
 		hexchat
 		hugo
 		hydrus
@@ -181,12 +181,11 @@
 		ruff
 		rustup
 		sigil
-		signal-desktop
+		# signal-desktop # Some sort of security issue blocking build as of 2026-06-28
 		sqlitebrowser
 		syncplay
 		trash-cli
 		uv
-# 		vdhcoapp
 		vlc
 		vorta
 		wget
@@ -195,7 +194,7 @@
 		yt-dlg # No nice start shortcut; see about patching one in
 		yt-dlp
 		zip
-		# zulip # Broken as of 2026-06-07 due to dependence on Electron 39, pending upstream update
+		# zulip # Broken as of 2026-06-28 due to dependence on Electron 39, pending upstream update
 
 		# Games
 
