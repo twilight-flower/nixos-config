@@ -19,8 +19,7 @@
 	###################################
 
 	imports = [
-		# This sub-splitting is currently experimental. See if it works comfortably in practice; if it doesn't, re-merge these with the main file.
-# 		./software/adb.nix
+		# Software with bundled options I've factored into separate files to make bundling clear
 		./software/cdemu.nix
 		./software/firefox.nix
 		./software/makemkv.nix
@@ -28,6 +27,9 @@
 		./software/piper.nix # Only relevant as long as I have a relevantly-configurable mouse
 		./software/ssh.nix
 		./software/vscode.nix
+
+		# Personal derivations (for cases where they're implemented in modular form and so need import rather than callPackage)
+		./software/derivations/mokuro-reader/module.nix
 	];
 
 	#############################
@@ -90,6 +92,7 @@
 	};
 	programs.kclock.enable = true;
 	programs.kdeconnect.enable = true;
+	services.mokuro-reader.enable = true;
 	programs.nano.enable = true; # Defaults true
 # 	programs.nix-ld.enable = true; # Unsure whether I'll actually use this; enable if a use emerges
 	programs.obs-studio.enable = true;
@@ -233,7 +236,7 @@
 
 		(callPackage ./software/derivations/alterorb-launcher.nix {})
 		(callPackage ./software/derivations/eqonomize.nix {})
-		(callPackage ./software/derivations/grist-desktop.nix {}) # TODO: give this a decent desktop entry
+		(callPackage ./software/derivations/grist-desktop.nix {})
 		(callPackage ./software/derivations/rib.nix {})
 	];
 
@@ -255,7 +258,6 @@
 	# kindlegen # (was on nixpkgs in ye olde dayes, got removed when Amazon dropped official support, see about building with the old derivation and the AUR version's archive.org link (or possibly the version from Kindle Previewer?))
 	# kosmos-funorb-launcher
 	# lostcity
-	# Mokuro web reader (for local hosting and removing reliance on the cloud tool)
 
 	#############################
 	##   Managed via not-Nix   ##
