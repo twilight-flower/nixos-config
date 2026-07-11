@@ -26,7 +26,10 @@
 		./software/nushell.nix
 		./software/piper.nix # Only relevant as long as I have a relevantly-configurable mouse
 		./software/ssh.nix
-		./software/vscode.nix
+
+		# Software with overrides relative to package default
+		./software/overrides/vlc.nix # Has makemkv/libmmbd plugged into it
+		./software/overrides/vscode.nix # Simple with-extensions override
 
 		# Personal derivations (for cases where they're implemented in modular form and so need import rather than callPackage)
 		./software/derivations/mokuro-reader/module.nix
@@ -189,7 +192,6 @@
 		syncplay
 		trash-cli
 		uv
-		vlc
 		vorta
 		wget
 		xrandr
@@ -224,7 +226,6 @@
 		hyphenDicts.en_US # spellcheck
 		# kdePackages.kio-gdrive # for KOrganizer to handle Google Calendar, possibly
 		# libappindicator # for some programs' taskbar widgets, possibly
-		# libdvdcss # for VLC to read DVDs, possibly
 		nil # nix language server
 		unrar # for calibre
 
