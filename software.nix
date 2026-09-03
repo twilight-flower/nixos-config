@@ -165,6 +165,7 @@
 		kid3
 		libqalculate
 		libreoffice-qt-fresh
+		lmstudio
 		lutris
 		magic-wormhole
 		mediainfo

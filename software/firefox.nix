@@ -111,6 +111,14 @@
                     private_browsing = false;
                     updates_disabled = true;
                 };
+                # bypass-paywalls-clean
+                "magnolia@12.34" = {
+                    install_url = "https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/release/0facfab5-936b-43ab-8b88-be067ee6a81a/2fae6220-7ce7-4ac8-b4d8-b4529d9013f6/download";
+                    installation_mode = "force_installed";
+                    default_area = "menupanel";
+                    private_browsing = false;
+                    updates_disabled = true;
+                };
                 # Conex
                 "{ec9d70ea-0229-49c0-bbf7-0df9bbccde35}" = {
                     install_url = "https://addons.mozilla.org/firefox/downloads/file/4272819/conex-0.9.8resigned1.xpi";
@@ -209,7 +217,6 @@
                     private_browsing = true;
                     updates_disabled = true;
                 };
-                # Tabliss omitted because of sync problems; figure out a better way to keep my notes
                 # Tampermonkey
                 "firefox@tampermonkey.net" = {
                     install_url = "https://addons.mozilla.org/firefox/downloads/file/4624137/tampermonkey-5.4.1.xpi";
@@ -347,6 +354,7 @@
         preferences = {
             # Very likely there's lots more to set here
             "browser.aboutConfig.showWarning" = false;
+            "browser.tabs.closeWindowWithLastTab" = false;
             "browser.translations.automaticallyPopup" = false;
             "extensions.activeThemeID" = "firefox-alpenglow@mozilla.org";
             "general.autoScroll" = true;
