@@ -2,7 +2,7 @@
 
 {
 	imports = [
-		./nix-maid.nix
+		../nix-maid.nix
 	];
 
 	environment.systemPackages = with pkgs; [
@@ -33,7 +33,7 @@
 
 	users.users.alyssa = {
 		maid = {
-			file.xdg_config."Code/User/settings.json".source = ../dotfiles/vscode/settings.json;
+			file.xdg_config."Code/User/settings.json".source = ../../dotfiles/vscode/settings.json;
 		};
 	};
 }
