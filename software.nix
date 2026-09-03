@@ -129,7 +129,7 @@
 		android-tools
 		audacity
 		binary-object-scanner
-		# bitwarden-desktop # Broken as of 2026-06-28, pending upstream Electron update
+		bitwarden-desktop
 		borgbackup
 		calibre
 		cargo-dist
@@ -148,7 +148,7 @@
 		gimp3 # There's also a gimp3-with-plugins version. Differences are unclear.
 		graphviz
 		handbrake
-		# heroic # Some sort of security issue blocking build as of 2026-06-28
+		heroic
 		hexchat
 		hugo
 		hydrus
@@ -187,7 +187,7 @@
 		ruff
 		rustup
 		sigil
-		# signal-desktop # Some sort of security issue blocking build as of 2026-06-28
+		signal-desktop
 		sqlitebrowser
 		syncplay
 		trash-cli
@@ -199,7 +199,7 @@
 		yt-dlg # No nice start shortcut; see about patching one in
 		yt-dlp
 		zip
-		# zulip # Broken as of 2026-06-28 due to dependence on Electron 39, pending upstream update
+		zulip
 
 		# Games
 
