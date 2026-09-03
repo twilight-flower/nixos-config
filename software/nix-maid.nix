@@ -1,7 +1,7 @@
 {...}:
 
 let
-	nix-maid = import (fetchTarball "https://github.com/viperML/nix-maid/archive/d362e71ba087919822ec4f5c41b7572d828c749e.tar.gz");
+	nix-maid = import (fetchTarball "https://codeberg.org/viperML/nix-maid/archive/cdb2642fc53479be55013f0d7728cfabc01f0d19.tar.gz");
 in
 {
 	imports = [
