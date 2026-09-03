@@ -350,6 +350,7 @@
             "browser.translations.automaticallyPopup" = false;
             "extensions.activeThemeID" = "firefox-alpenglow@mozilla.org";
             "general.autoScroll" = true;
+            "places.history.expiration.max_pages" = 2147483647;
             "widget.use-xdg-desktop-portal.file-picker" = 1;
         };
     };

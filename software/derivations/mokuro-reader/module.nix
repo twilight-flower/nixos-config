@@ -17,7 +17,7 @@ in
 		address = lib.mkOption {
 			type = lib.types.str;
 			default = "127.0.0.1";
-			description = "Address for the server to listen on. Use 0.0.0.0 to serve to the whole LAN (e.g. for reading on a tablet), likely in combination with openFirewall.";
+			description = "Address for the server to listen on.";
 		};
 
 		port = lib.mkOption {
