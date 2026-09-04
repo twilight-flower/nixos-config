@@ -21,6 +21,7 @@
 	imports = [
 		# Software with bundled options I've factored into separate files to make bundling clear
 		./software/cdemu.nix
+		./software/fanficfare.nix
 		./software/firefox.nix
 		./software/makemkv.nix
 		./software/nushell.nix
@@ -139,7 +140,6 @@
 		discord
 		discordchatexporter-cli
 		element-desktop
-		fanficfare
 		featherpad # Consider researching alternatives at some point
 		# firefoxpwa # if Discord has the same problem as on Zeno, and not otherwise. Also requires a Firefox setting; see firefoxpwa package description for details
 		file

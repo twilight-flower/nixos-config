@@ -31,9 +31,7 @@
 		})
 	];
 
-	users.users.alyssa = {
-		maid = {
-			file.xdg_config."Code/User/settings.json".source = ../../dotfiles/vscode/settings.json;
-		};
+	users.users.alyssa.maid = {
+		file.xdg_config."Code/User/settings.json".source = ../../dotfiles/vscode/settings.json;
 	};
 }
