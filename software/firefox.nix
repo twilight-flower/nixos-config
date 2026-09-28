@@ -71,14 +71,6 @@
             DontCheckDefaultBrowser = true;
             ExtensionSettings = {
                 # Unsure if pinning versions like this will work or if it'll just cause the install to fail when the Firefox backend updates. Test to see, and switch to 'latest' URLs if it fails.
-                # Anki JPDB Reader
-                "{67e602c3-7324-4b00-85cd-b652eb47b0f9}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4554049/anki_jpdb_reader-0.7.1.xpi";
-                    installation_mode = "force_installed";
-                    default_area = "menupanel";
-                    private_browsing = false;
-                    updates_disabled = true;
-                };
                 # AO3 Enhancements
                 "ao3-enhancements@jsmnbom" = {
                     install_url = "https://addons.mozilla.org/firefox/downloads/file/4578591/ao3_enhancements-0.6.2.xpi";
@@ -155,6 +147,14 @@
                 # Indie Wiki Buddy
                 "{cb31ec5d-c49a-4e5a-b240-16c767444f62}" = {
                     install_url = "https://addons.mozilla.org/firefox/downloads/file/4585291/indie_wiki_buddy-3.13.8.xpi";
+                    installation_mode = "force_installed";
+                    default_area = "menupanel";
+                    private_browsing = false;
+                    updates_disabled = true;
+                };
+                # Jiten Reader
+                "reader@jiten.moe" = {
+                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4969117/jiten_reader-1.3.3.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
