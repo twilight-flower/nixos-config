@@ -154,7 +154,7 @@
                 };
                 # Jiten Reader
                 "reader@jiten.moe" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4969117/jiten_reader-1.3.3.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/file/5122350/jiten_reader-1.4.1.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
