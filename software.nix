@@ -1,7 +1,7 @@
 { lib, pkgs, ... }:
 
 # let
-# 	nixos-unstable = import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/e4bae1bd10c9c57b2cf517953ab70060a828ee6f.tar.gz") {}; # 2026-01-16
+# 	nixos-unstable = import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/3ec636362e1816bc2f0888fa0fa2c69f1bc9e504.tar.gz") {}; # 2026-01-16
 # in
 {
 	# Notes
@@ -140,7 +140,6 @@
 		featherpad # Consider researching alternatives at some point
 		# firefoxpwa # if Discord has the same problem as on Zeno, and not otherwise. Also requires a Firefox setting; see firefoxpwa package description for details
 		file
-		foliate # Has enough issues that I'm tempted to drop it and (sigh) fall back on Calibre
 		freac
 		gimp3 # There's also a gimp3-with-plugins version. Differences are unclear.
 		graphviz
@@ -179,6 +178,7 @@
 		qalculate-qt
 		qdirstat
 		quodlibet # Has a few variants; differences are unclear
+		readest
 		redumper
 		ruff
 		rustup
@@ -201,9 +201,10 @@
 
 		# Games
 
+		# bolt-launcher # Runescape once I switch over to a Jagex account, to avoid needing to try to build my own derivation for the native launcher
 		kdePackages.kmines # Minesweeper; bit mediocre; look into better alternatives
 		prismlauncher # Minecraft
-		runelite # Runescape; might lose me if Jagex launcher wins me over
+		runelite # Runescape
 
 		# Things I grudgingly might need for dev purposes but don't otherwise super want around
 
@@ -228,7 +229,7 @@
 
 		# Unstable
 
-		# Placeholder
+		# nixos-unstable.comfyui # doesn't actually work, because I don't have CUDA. Maybe it'll be fixed later, or maybe I can appimage-wrap Comfy Desktop, or something
 
 		# Personal derivations
 
@@ -242,8 +243,6 @@
 	##   To be packaged myself   ##
 	###############################
 
-	# Nice-to-have, safe to delay or deprioritize
-
 	# crossover (difficult, see https://github.com/NixOS/nixpkgs/issues/209545)
 	# dolphin-megasync
 	# foreign-language-text-reader (...if there's a verifiable legit source in the face of Whatever Is Going On with hapepo23)
@@ -251,8 +250,8 @@
 	# kosmos-funorb-launcher
 	# lostcity
 	# mpf-check
-	# stabilitymatrix, or comfyui, or something in that sphere (people had trouble building it in the past; see if I can use the GitHub build action as relevant inspiration)
-	# tumblr-backup (via uv)
+	# rift
+	# tumblr-backup (via uv?)
 
 	#############################
 	##   Managed via not-Nix   ##
