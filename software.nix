@@ -10,7 +10,6 @@
 	# In Arch, I have `festival` for TTS. But I never use it. Decide whether it's worth grabbing a local equivalent anyway. Also associated with Nix's `speechd`.
 	# `fprintd` iff I'm using fingerprint-reader-containing hardware and it doesn't populate into hardware-configuration.nix automatically.
 	# Maybe Wine, if I end up finding cases where I'd rather use it here than switch to the Windows side
-	# colord and its KDE integration seem to be currently not working. Debug so I can get a non-awful color profile into place.
 
 	nixpkgs.config.allowUnfree = true;
 
@@ -23,6 +22,7 @@
 		./software/cdemu.nix
 		./software/fanficfare.nix
 		./software/firefox.nix
+		./software/gallery-dl.nix
 		./software/makemkv.nix
 		./software/nushell.nix
 		./software/piper.nix # Only relevant as long as I have a relevantly-configurable mouse
@@ -156,9 +156,7 @@
 		inkscape
 		jq
 		kdePackages.kamoso
-		kdePackages.kfind # Do I ever actually use this?
 		kdePackages.kgraphviewer
-		kdePackages.kompare # Do I ever actually use this?
 		kdePackages.korganizer
 		krename
 		kdePackages.kweather # Awkward; see if better alternatives exist
@@ -220,7 +218,6 @@
 
 		kdePackages.audiocd-kio # plasma
 		kdePackages.colord-kde # plasma
-		ddcutil # plasma (better color management)
 		gcc # rustup
 		hunspell # spellcheck
 		hunspellDicts.en_US # spellcheck

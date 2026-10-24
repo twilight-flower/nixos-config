@@ -1,0 +1,24 @@
+{
+	"extractor": {
+		"webtoons": {
+			"base-directory": ".",
+			"directory": ["{comic_name|comic}", "{episode_no:>03} {episode_name}"],
+			"filename": {
+				"type == 'bgm'": "bgm{sortOrder}.{extension}",
+				"": "{num:>03}.{extension}"
+			},
+			"archive": ["{comic_name|comic}", "archive.sqlite3"],
+			"archive-format": "{title_no}_{episode_no}_{num}{audioId:?_//}",
+			"bgm": "m4a",
+			"sleep": 0.5,
+			"postprocessors": [
+				{
+					"name": "metadata",
+					"event": "file",
+					"directory": "metadata",
+					"skip": true
+				}
+			]
+		}
+	}
+}
