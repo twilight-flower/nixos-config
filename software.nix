@@ -6,9 +6,6 @@
 {
 	# Notes
 
-	# In Arch, I have `base` giving me a basic package-stack. Figure out the NixOS equivalent so I can properly enumerate what I've got installed. (nano, sudo, etc, apparently via defaults like programs.nano.enabled = true and so forth; might be hard to get the enumeration.)
-	# In Arch, I have `festival` for TTS. But I never use it. Decide whether it's worth grabbing a local equivalent anyway. Also associated with Nix's `speechd`.
-	# `fprintd` iff I'm using fingerprint-reader-containing hardware and it doesn't populate into hardware-configuration.nix automatically.
 	# Maybe Wine, if I end up finding cases where I'd rather use it here than switch to the Windows side
 
 	nixpkgs.config.allowUnfree = true;
@@ -192,6 +189,8 @@
 		trash-cli
 		uv
 		vorta
+		# wineWow64Packages.stagingFull # Possibly replace with stable once stable has merged in AF_UNIX support
+		# winetricks
 		wget
 		xrandr
 		yacreader
@@ -243,12 +242,6 @@
 	##   To be packaged myself   ##
 	###############################
 
-	# High priority, potential blocker on OS-switch
-
-	# mpf-check
-	# stabilitymatrix, or comfyui, or something in that sphere (people had trouble building it in the past; see if I can use the GitHub build action as relevant inspiration)
-	# tumblr-utils (will be inconvenient secret-management-wise around API key)
-
 	# Nice-to-have, safe to delay or deprioritize
 
 	# crossover (difficult, see https://github.com/NixOS/nixpkgs/issues/209545)
@@ -257,10 +250,22 @@
 	# kindlegen # (was on nixpkgs in ye olde dayes, got removed when Amazon dropped official support, see about building with the old derivation and the AUR version's archive.org link (or possibly the version from Kindle Previewer?))
 	# kosmos-funorb-launcher
 	# lostcity
+	# mpf-check
+	# stabilitymatrix, or comfyui, or something in that sphere (people had trouble building it in the past; see if I can use the GitHub build action as relevant inspiration)
+	# tumblr-backup (via uv)
 
 	#############################
 	##   Managed via not-Nix   ##
 	#############################
+
+	# MusicBee
+	#   Installed via wine
+	#   Setup:
+	#
+	#   ```nu
+	#   $env.WINEPREFIX = $"($env.HOME)/.local/share/wineprefixes/musicbee"
+	#   # TODO: figure out the rest, getting winetricks working right here turned out surprisingly tricky
+	#   ```
 
 	# Rust
 	#   Managed via rustup
