@@ -172,7 +172,7 @@
 		python3
 		qalculate-qt
 		qdirstat
-		quodlibet # Has a few variants; differences are unclear
+		quodlibet-full
 		readest
 		redumper
 		ruff
