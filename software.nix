@@ -238,7 +238,7 @@
 	##   To be packaged myself   ##
 	###############################
 
-	# crossover (difficult, see https://github.com/NixOS/nixpkgs/issues/209545)
+	# crossover (if not beaten to it; see https://github.com/NixOS/nixpkgs/pull/566996)
 	# dolphin-megasync
 	# foreign-language-text-reader (...if there's a verifiable legit source in the face of Whatever Is Going On with hapepo23)
 	# kindlegen # (was on nixpkgs in ye olde dayes, got removed when Amazon dropped official support, see about building with the old derivation and the AUR version's archive.org link (or possibly the version from Kindle Previewer?))
@@ -258,7 +258,7 @@
 	#
 	#   ```nu
 	#   $env.WINEPREFIX = $"($env.HOME)/.local/share/wineprefixes/musicbee"
-	#   # TODO: figure out the rest, getting winetricks working right here turned out surprisingly tricky
+	#   # TODO: figure out the rest; getting winetricks working right here turned out surprisingly tricky
 	#   ```
 
 	# Rust

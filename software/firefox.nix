@@ -44,7 +44,7 @@
                 AllowBackup = true;
                 AllowRestore = true;
             };
-            Containers.Default = [ # This is currently not working; fix it
+            Containers.Default = [
                 {
                     name = "Alts";
                     icon = "fingerprint";
@@ -70,7 +70,6 @@
             };
             DontCheckDefaultBrowser = true;
             ExtensionSettings = {
-                # Unsure if pinning versions like this will work or if it'll just cause the install to fail when the Firefox backend updates. Test to see, and switch to 'latest' URLs if it fails.
                 # AO3 Enhancements
                 "ao3-enhancements@jsmnbom" = {
                     install_url = "https://addons.mozilla.org/firefox/downloads/file/4578591/ao3_enhancements-0.6.2.xpi";
@@ -89,23 +88,31 @@
                 };
                 # Bitwarden Password Manager
                 "{446900e4-71c2-419f-a6a7-df9c091e268b}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4664623/bitwarden_password_manager-2025.12.1.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/file/5182191/bitwarden_password_manager-2026.10.1.xpi";
                     installation_mode = "force_installed";
-                    default_area = "menupanel";
+                    default_area = "navbar";
                     private_browsing = true;
                     updates_disabled = true;
                 };
-                # Booru Slideshow
-                "{1bb0deba-416a-4848-b119-9b94f37a268d}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4523968/booru_slideshow_official-10.5.xpi";
+                # Bypass Paywalls Clean
+                "magnolia@12.34" = {
+                    install_url = "https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/release/0facfab5-936b-43ab-8b88-be067ee6a81a/2fae6220-7ce7-4ac8-b4d8-b4529d9013f6/download";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
                     updates_disabled = true;
                 };
-                # bypass-paywalls-clean
-                "magnolia@12.34" = {
-                    install_url = "https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/release/0facfab5-936b-43ab-8b88-be067ee6a81a/2fae6220-7ce7-4ac8-b4d8-b4529d9013f6/download";
+                # Cookie-Editor
+                "{c3c10168-4186-445c-9c5b-63f12b8e2c87}" = {
+                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4241002/cookie_editor-1.13.0.xpi";
+                    installation_mode = "force_installed";
+                    default_area = "menupanel";
+                    private_browsing = false;
+                    updates_disabled = true;
+                };
+                # cookies.txt
+                "{12cf650b-1822-40aa-bff0-996df6948878}" = {
+                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4624727/cookies_txt-1.0.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
@@ -169,7 +176,7 @@
                     updates_disabled = true;
                 };
                 # Kagi Translate
-                "{bd6be57d-91d7-41d2-b61d-3ba20f7942e5}" = {
+                "https://addons.mozilla.org/firefox/downloads/file/5022926/kagi_translate-0.1.10.xpi" = {
                     install_url = "https://addons.mozilla.org/firefox/downloads/file/4635166/kagi_translate-0.1.6.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
