@@ -4,10 +4,6 @@
 # 	nixos-unstable = import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/3ec636362e1816bc2f0888fa0fa2c69f1bc9e504.tar.gz") {}; # 2026-01-16
 # in
 {
-	# Notes
-
-	# Maybe Wine, if I end up finding cases where I'd rather use it here than switch to the Windows side
-
 	nixpkgs.config.allowUnfree = true;
 
 	###################################
@@ -147,7 +143,7 @@
 		heroic
 		hexchat
 		hugo
-		hydrus
+		# hydrus # Broken as of 2026-10-29; hopefully it'll be fixed soon
 		imagemagick
 		inkscape
 		jq
@@ -172,7 +168,6 @@
 		obsidian
 		pandoc
 		kdePackages.partitionmanager
-		# perl # Comes with zipdetails packed in, but also lots of other stuff. Unclear if there's any good way to get zipdetails alone.
 		profile-cleaner
 		python314 # Might need manual upgrading with yearly releases :(
 		qalculate-qt

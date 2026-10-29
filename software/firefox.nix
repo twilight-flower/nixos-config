@@ -1,5 +1,5 @@
 {pkgs, ...}:
-# TODO: figure out whether to use {Feedbro, Tabliss}; figure out script-definition-in-Nix for {Stylus, Tampermonkey}
+# TODO: figure out script-definition-in-Nix for {Stylus, Tampermonkey}
 {
     programs.firefox = {
         enable = true;
