@@ -1,5 +1,20 @@
 {
 	"extractor": {
+		"fanbox": {
+			"#": "Currently broken; see https://codeberg.org/mikf/gallery-dl/issues/7. Todo once the brokenness is resolved: use `num`, zero-padded where applicable and dropping the cover image where applicable, for filenames; ideally hardcode directory-to-save-to based on machine/hostname and name of creator I'm extracting from, although that might be impractical.",
+			"cookies": ["firefox"],
+			"base-directory": ".",
+			"directory": ["{title}"],
+			"sleep": 0.5,
+			"postprocessors": [
+				{
+					"name": "metadata",
+					"event": "file",
+					"directory": "metadata",
+					"skip": true
+				}
+			]
+		},
 		"webtoons": {
 			"base-directory": ".",
 			"directory": ["{comic_name|comic}", "{episode_no:>03} {episode_name}"],
@@ -7,8 +22,6 @@
 				"type == 'bgm'": "bgm{sortOrder}.{extension}",
 				"": "{num:>03}.{extension}"
 			},
-			"archive": ["{comic_name|comic}", "archive.sqlite3"],
-			"archive-format": "{title_no}_{episode_no}_{num}{audioId:?_//}",
 			"bgm": "m4a",
 			"sleep": 0.5,
 			"postprocessors": [
