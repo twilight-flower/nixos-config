@@ -137,6 +137,7 @@
 		# firefoxpwa # if Discord has the same problem as on Zeno, and not otherwise. Also requires a Firefox setting; see firefoxpwa package description for details
 		file
 		freac
+		# ghostty # Experiment with config; might end up replacing Konsole viably, I don't know
 		gimp3 # There's also a gimp3-with-plugins version. Differences are unclear.
 		graphviz
 		handbrake
@@ -196,10 +197,9 @@
 
 		# Games
 
-		# bolt-launcher # Runescape once I switch over to a Jagex account, to avoid needing to try to build my own derivation for the native launcher
+		bolt-launcher # Runescape; I may replace this later with a non-Nix-managed copy of the official launcher appimage
 		kdePackages.kmines # Minesweeper; bit mediocre; look into better alternatives
 		prismlauncher # Minecraft
-		runelite # Runescape
 
 		# Things I grudgingly might need for dev purposes but don't otherwise super want around
 
@@ -232,6 +232,14 @@
 		(callPackage ./software/derivations/eqonomize.nix {})
 		(callPackage ./software/derivations/grist-desktop.nix {})
 		(callPackage ./software/derivations/rib.nix {})
+
+		# # Autostart
+
+		# Firefox; AMBIGUOUS IF THIS WORKS; TEST FURTHER
+		(makeAutostartItem {
+			name = "firefox";
+			package = firefox;
+		})
 	];
 
 	###############################
@@ -246,14 +254,14 @@
 	# lostcity
 	# mpf-check
 	# rift
-	# tumblr-backup (via uv?)
+	# tumblr-backup
 
 	#############################
 	##   Managed via not-Nix   ##
 	#############################
 
 	# MusicBee
-	#   Installed via wine
+	#   Installed via wine (IN PROGRESS; NOT YET WORKING PROPERLY)
 	#   Setup:
 	#
 	#   ```nu
