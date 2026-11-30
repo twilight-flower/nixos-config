@@ -125,6 +125,7 @@
 		binary-object-scanner
 		bitwarden-desktop
 		borgbackup
+		cabal-install
 		calibre
 		cargo-dist
 		cargo-msrv
@@ -137,10 +138,12 @@
 		# firefoxpwa # if Discord has the same problem as on Zeno, and not otherwise. Also requires a Firefox setting; see firefoxpwa package description for details
 		file
 		freac
+		ghc
 		# ghostty # Experiment with config; might end up replacing Konsole viably, I don't know
 		gimp3 # There's also a gimp3-with-plugins version. Differences are unclear.
 		graphviz
 		handbrake
+		haskell-language-server
 		heroic
 		hexchat
 		hugo

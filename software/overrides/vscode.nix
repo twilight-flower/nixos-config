@@ -8,6 +8,9 @@
 	environment.systemPackages = with pkgs; [
 		(vscode-with-extensions.override {
 			vscodeExtensions = with vscode-extensions; [
+				# Haskell
+				haskell.haskell
+
 				# Nix
 				bbenoist.nix
 
