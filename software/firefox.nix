@@ -72,27 +72,24 @@
             ExtensionSettings = {
                 # AO3 Enhancements
                 "ao3-enhancements@jsmnbom" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4578591/ao3_enhancements-0.6.2.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/ao3_enhancements/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Awesome RSS
                 "{97d566da-42c5-4ef4-a03b-5a2e5f7cbcb2}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4272927/awesome_rss-1.3.6resigned1.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/awesome_rss/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Bitwarden Password Manager
                 "{446900e4-71c2-419f-a6a7-df9c091e268b}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/5182191/bitwarden_password_manager-2026.10.1.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/bitwarden_password_manager/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "navbar";
                     private_browsing = true;
-                    updates_disabled = true;
                 };
                 # Bypass Paywalls Clean
                 "magnolia@12.34" = {
@@ -100,185 +97,162 @@
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Cookie-Editor
                 "{c3c10168-4186-445c-9c5b-63f12b8e2c87}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4241002/cookie_editor-1.13.0.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/cookie_editor/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # cookies.txt
                 "{12cf650b-1822-40aa-bff0-996df6948878}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4624727/cookies_txt-1.0.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/cookies_txt/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Conex
                 "{ec9d70ea-0229-49c0-bbf7-0df9bbccde35}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4272819/conex-0.9.8resigned1.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/conex/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Dark Reader
                 "addon@darkreader.org" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4665768/darkreader-4.9.119.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/darkreader/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = true;
-                    updates_disabled = true;
                 };
                 # Feedbro? Might be hard to coordinate between browser profiles; look into alternate feed-reading tech
                 # Firefox Multi-Account Containers
                 "@testpilot-containers" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4627302/multi_account_containers-8.3.6.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/multi_account_containers/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Image Search Options
                 "{4a313247-8330-4a81-948e-b79936516f78}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/3059971/image_search_options-3.0.12.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/image_search_options/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Indie Wiki Buddy
                 "{cb31ec5d-c49a-4e5a-b240-16c767444f62}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4585291/indie_wiki_buddy-3.13.8.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/indie_wiki_buddy/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Jiten Reader
                 "reader@jiten.moe" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/5122350/jiten_reader-1.4.1.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/jiten_reader/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Kagi Search
                 "search@kagi.com" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4429158/kagi_search_for_firefox-0.7.6.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/kagi_search_for_firefox/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = true;
-                    updates_disabled = true;
                 };
                 # Kagi Translate
                 "https://addons.mozilla.org/firefox/downloads/file/5022926/kagi_translate-0.1.10.xpi" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4635166/kagi_translate-0.1.6.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/kagi_translate/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = true;
-                    updates_disabled = true;
                 };
                 # Outbox for Tumblr
                 "{ff20bd71-d65d-439f-b48a-c12627f3f2a3}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4638609/outbox_for_tumblr-2.2.0.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/outbox_for_tumblr/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Plasma Integration
                 "plasma-browser-integration@kde.org" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4614817/plasma_integration-2.1.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/plasma_integration/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = true;
-                    updates_disabled = true;
                 };
                 # Progressive Web Apps for Firefox omitted until such a time as there's a specific PWA I want
                 # Rotate and Zoom Image
                 "rotate-and-zoom-image@mikk.cz" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/3929880/rotate_and_zoom_image-2.0.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/rotate_and_zoom_image/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = true;
-                    updates_disabled = true;
                 };
                 # SingleFile
                 "{531906d3-e22f-4a6c-a102-8057b88a1a63}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4644494/single_file-1.22.96.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/single_file/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = true;
-                    updates_disabled = true;
                 };
                 # Stylus
                 "{7a7a4a92-a2a0-41d1-9fd7-1e92480d612d}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4661054/styl_us-2.3.19_qtD9vir.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/styl_us/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = true;
-                    updates_disabled = true;
                 };
                 # Tampermonkey
                 "firefox@tampermonkey.net" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4624137/tampermonkey-5.4.1.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/tampermonkey/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = true;
-                    updates_disabled = true;
                 };
                 # uBlock Origin
                 "uBlock0@raymondhill.net" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4629131/ublock_origin-1.68.0.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/ublock_origin/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = true;
-                    updates_disabled = false; # Needs updates to keep up with ad networks
                 };
                 # Video DownloadHelper
                 "{b9db16a4-6edc-47ec-a1f4-b86292ed211d}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4666829/video_downloadhelper-10.1.37.2.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/video_downloadhelper/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # Wayback Machine
                 "wayback_machine@mozilla.org" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4047136/wayback_machine_new-3.2.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/wayback_machine_new/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # WishList
                 "{0f50e9bc-7601-4d76-9adb-6aa11dd23c0e}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4385108/wishlist_com-2.9.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/wishlist_com/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
                 # XKit Rewritten
                 "{6e710c58-36cc-49d6-b772-bfc3030fa56e}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4637725/xkit_rewritten-1.1.6.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/xkit_rewritten/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true; # Consider setting to false if keeping up with tumblr updates manually is too annoying
                 };
                 # Yomitan
                 "{6b733b82-9261-47ee-a595-2dda294a4d08}" = {
-                    install_url = "https://addons.mozilla.org/firefox/downloads/file/4662129/yomitan-25.12.31.0.xpi";
+                    install_url = "https://addons.mozilla.org/firefox/downloads/latest/yomitan/latest.xpi";
                     installation_mode = "force_installed";
                     default_area = "menupanel";
                     private_browsing = false;
-                    updates_disabled = true;
                 };
             };
             FirefoxHome = {
