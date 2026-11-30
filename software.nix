@@ -227,7 +227,7 @@
 
 		# Unstable
 
-		# nixos-unstable.comfyui # doesn't actually work, because I don't have CUDA. Maybe it'll be fixed later, or maybe I can appimage-wrap Comfy Desktop, or something
+		# nixos-unstable.comfyui # doesn't actually work, because I don't have CUDA. Fixes may merge in from https://github.com/utensils/comfyui-nix/pull/112 given time?
 
 		# Personal derivations
 
