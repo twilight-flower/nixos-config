@@ -1,7 +1,8 @@
 {
 	"extractor": {
 		"fanbox": {
-			"#": "Currently broken; see https://codeberg.org/mikf/gallery-dl/issues/7. Todo once the brokenness is resolved: use `num`, zero-padded where applicable and dropping the cover image where applicable, for filenames; ideally hardcode directory-to-save-to based on machine/hostname and name of creator I'm extracting from, although that might be impractical.",
+			"#": "Currently broken; see https://codeberg.org/mikf/gallery-dl/issues/7.",
+			"#": "Todo once the brokenness is resolved: use `num`, zero-padded where applicable and dropping the cover image where applicable, for filenames; ideally hardcode directory-to-save-to based on machine/hostname and name of creator I'm extracting from, although that might be impractical.",
 			"cookies": ["firefox"],
 			"base-directory": ".",
 			"directory": ["{title}"],
