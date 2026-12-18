@@ -63,16 +63,20 @@
 		extraGroups = [ "networkmanager" "wheel" ];
 		packages = with pkgs; [
 			(makeAutostartItem {
-				name = "firefox";
-				package = firefox;
-			})
-			(makeAutostartItem {
 				name = "autostart-script";
 				package = makeDesktopItem {
 					name = "autostart-script";
 					desktopName = "Autostart Script";
 					exec = "/home/alyssa/Miscellanea/Programming/Shell/Autostart/autostart.nu";
 				};
+			})
+			(makeAutostartItem {
+				name = "firefox";
+				package = firefox;
+			})
+			(makeAutostartItem {
+				name = "thunderbird";
+				package = thunderbird;
 			})
 		];
 	};
