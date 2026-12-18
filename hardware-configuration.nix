@@ -34,6 +34,7 @@
   fileSystems."/mnt/windows" =
     { device = "/dev/disk/by-uuid/B6F2A3A0F2A362FB";
       fsType = "ntfs3";
+      options = [ "uid=1000" "gid=100" "umask=077" "nofail" ];
     };
 
   swapDevices = [ ];
