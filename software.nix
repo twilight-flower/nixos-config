@@ -232,13 +232,6 @@
 		(callPackage ./software/derivations/eqonomize.nix {})
 		(callPackage ./software/derivations/grist-desktop.nix {})
 		(callPackage ./software/derivations/rib.nix {})
-
-		# # Autostart
-
-		(makeAutostartItem {
-			name = "firefox";
-			package = firefox;
-		})
 	];
 
 	###############################
