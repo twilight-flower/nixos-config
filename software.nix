@@ -135,7 +135,6 @@
 		discordchatexporter-cli
 		element-desktop
 		featherpad # Consider researching alternatives at some point
-		# firefoxpwa # if Discord has the same problem as on Zeno, and not otherwise. Also requires a Firefox setting; see firefoxpwa package description for details
 		file
 		freac
 		ghc
@@ -145,9 +144,9 @@
 		handbrake
 		haskell-language-server
 		heroic
-		hexchat
+		# hexchat # Deprecated in nixpkgs 26.11; replace, possibly with halloy?
 		hugo
-		# hydrus # Broken as of 2026-10-29; hopefully it'll be fixed soon
+		hydrus
 		imagemagick
 		inkscape
 		jq
@@ -231,7 +230,7 @@
 
 		# Personal derivations
 
-		(callPackage ./software/derivations/alterorb-launcher.nix {})
+		# (callPackage ./software/derivations/alterorb-launcher.nix {}) # Broke with update to nixpkgs 26.11; fix later
 		(callPackage ./software/derivations/eqonomize.nix {})
 		(callPackage ./software/derivations/grist-desktop.nix {})
 		(callPackage ./software/derivations/rib.nix {})

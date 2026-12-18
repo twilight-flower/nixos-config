@@ -183,7 +183,6 @@
                     default_area = "menupanel";
                     private_browsing = true;
                 };
-                # Progressive Web Apps for Firefox omitted until such a time as there's a specific PWA I want
                 # Rotate and Zoom Image
                 "rotate-and-zoom-image@mikk.cz" = {
                     install_url = "https://addons.mozilla.org/firefox/downloads/latest/rotate_and_zoom_image/latest.xpi";
