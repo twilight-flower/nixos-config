@@ -5,7 +5,7 @@
 	makeDesktopItem,
 }:
 
-appimageTools.wrapType1 rec {
+appimageTools.wrapType2 rec {
 	pname = "grist-desktop";
 	version = "0.3.12";
 

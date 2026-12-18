@@ -227,7 +227,7 @@
 
 		# Personal derivations
 
-		# (callPackage ./software/derivations/alterorb-launcher.nix {}) # Broke with update to nixpkgs 26.11; fix later
+		(callPackage ./software/derivations/alterorb-launcher.nix {})
 		(callPackage ./software/derivations/eqonomize.nix {})
 		(callPackage ./software/derivations/grist-desktop.nix {})
 		(callPackage ./software/derivations/rib.nix {})

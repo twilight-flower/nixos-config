@@ -1,6 +1,6 @@
-NixOS config for Aoko.
+NixOS config for Alice.
 
-Likely adaptable to other machines given minimal effort. (Although the hardware part will need to be regenerated.)
+Likely adaptable to other machines given minimal effort. (Although the hardware part will need to be regenerated, and other tweaks may be needed as well.)
 
 To quickly get started on a new machine:
 

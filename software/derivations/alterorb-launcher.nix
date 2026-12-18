@@ -31,7 +31,7 @@ maven.buildMavenPackage rec {
 		hash = "sha256-ea90LshTWVxYHhaJNojBSIoeuCoBvCvsp1vOKfRFWYU=";
 	};
 
-	mvnHash = "sha256-YyuISxh1H0AVP46QzhiNplyeHCm6RP1stHl7BNB7rY0=";
+	mvnHash = "sha256-4ywIlvI7A748RBC3BPCq41FFxRvuVpeoVXMtmv3r+Dc=";
 
 	desktop = makeDesktopItem {
 		name = "alterorb-launcher";
