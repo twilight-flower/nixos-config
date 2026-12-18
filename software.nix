@@ -34,11 +34,8 @@
 	#############################
 
 	# Enable SDDM and Plasma
-	services.displayManager.sddm.enable = true; # There's apparently now a native Plasma fork of SDDM. Try switching to that: `plasma-login-manager` in place of `sddm` here, and... something? (Claude thinks `plasmalogin`) in the wallet unlock line below
+	services.displayManager.plasma-login-manager.enable = true;
 	services.desktopManager.plasma6.enable = true;
-
-	# Automatically unlock KDE Wallet on login
-	security.pam.services.sddm.kwallet.enable = true;
 
 	# Disable unwanted software installed with Plasma by default
 	environment.plasma6.excludePackages = with pkgs.kdePackages; [
@@ -157,7 +154,7 @@
 		kdePackages.kweather # Awkward; see if better alternatives exist
 		kid3
 		libqalculate
-		libreoffice-qt-fresh
+		libreoffice-qt
 		lmstudio
 		lutris
 		magic-wormhole
