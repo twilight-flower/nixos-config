@@ -1,7 +1,10 @@
 {...}:
 
 let
-	nix-maid = import (fetchTarball "https://codeberg.org/viperML/nix-maid/archive/cdb2642fc53479be55013f0d7728cfabc01f0d19.tar.gz");
+	nix-maid = import (fetchGit {
+		url = "https://codeberg.org/viperML/nix-maid";
+		rev = "c2fe209b8bee07195fd0fc5e4379aba0b4b0a055";
+	});
 in
 {
 	imports = [
