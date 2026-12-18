@@ -98,6 +98,8 @@
 	# Or disable the firewall altogether.
 	# networking.firewall.enable = false;
 
+	environment.sessionVariables.NIXOS_OZONE_WL = "1";
+
 	hardware.bluetooth.enable = true;
 
 	fonts.packages = with pkgs; [
