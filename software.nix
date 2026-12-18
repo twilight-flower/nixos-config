@@ -184,6 +184,7 @@
 		syncplay
 		trash-cli
 		uv
+		vita3k
 		vorta
 		# wineWow64Packages.stagingFull # Possibly replace with stable once stable has merged in AF_UNIX support
 		# winetricks
