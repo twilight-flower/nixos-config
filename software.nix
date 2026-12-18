@@ -16,6 +16,7 @@
 		./software/fanficfare.nix
 		./software/firefox.nix
 		./software/gallery-dl.nix
+		./software/halloy.nix
 		./software/makemkv.nix
 		./software/nushell.nix
 		./software/piper.nix # Only relevant as long as I have a relevantly-configurable mouse
@@ -138,10 +139,10 @@
 		# ghostty # Experiment with config; might end up replacing Konsole viably, I don't know
 		gimp3 # There's also a gimp3-with-plugins version. Differences are unclear.
 		graphviz
+		halloy
 		handbrake
 		haskell-language-server
 		heroic
-		# hexchat # Deprecated in nixpkgs 26.11; replace, possibly with halloy?
 		hugo
 		hydrus
 		imagemagick
@@ -234,7 +235,6 @@
 
 		# # Autostart
 
-		# Firefox; AMBIGUOUS IF THIS WORKS; TEST FURTHER
 		(makeAutostartItem {
 			name = "firefox";
 			package = firefox;
