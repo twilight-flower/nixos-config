@@ -69,6 +69,6 @@ maven.buildMavenPackage rec {
 		sourceProvenance = [sourceTypes.fromSource];
 		# maintainers = "twilight-flower" # TODO
 		mainProgram = "alterorb-launcher";
-		platforms = ["x86_64-linux"];
+		platforms = lib.platforms.linux;
 	};
 }

@@ -229,6 +229,7 @@
 		# Personal derivations
 
 		(callPackage ./software/derivations/alterorb-launcher.nix {})
+		(callPackage ./software/derivations/bt-dualboot.nix {})
 		(callPackage ./software/derivations/eqonomize.nix {})
 		(callPackage ./software/derivations/grist-desktop.nix {})
 		(callPackage ./software/derivations/rib.nix {})

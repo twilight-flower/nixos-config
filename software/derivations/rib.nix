@@ -26,6 +26,6 @@ rustPlatform.buildRustPackage rec {
 		sourceProvenance = [sourceTypes.fromSource];
 		# maintainers = "twilight-flower" # TODO
 		mainProgram = "rib";
-		platforms = ["x86_64-linux"];
+		platforms = lib.platforms.linux;
 	};
 }

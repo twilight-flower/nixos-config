@@ -39,6 +39,6 @@ appimageTools.wrapType2 rec {
 		sourceProvenance = [sourceTypes.binaryNativeCode];
 		# maintainers = "twilight-flower" # TODO
 		mainProgram = "grist-desktop";
-		platforms = ["x86_64-linux"];
+		platforms = lib.platforms.linux;
 	};
 }

@@ -57,6 +57,6 @@ buildNpmPackage rec {
 		license = licenses.gpl3Only; # Double-check before publishing
 		sourceProvenance = [sourceTypes.fromSource];
 		# maintainers = "twilight-flower" # TODO
-		platforms = ["x86_64-linux"];
+		platforms = lib.platforms.linux;
 	};
 }

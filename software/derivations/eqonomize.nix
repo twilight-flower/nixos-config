@@ -40,6 +40,6 @@ stdenv.mkDerivation rec {
 		sourceProvenance = [sourceTypes.fromSource];
 		# maintainers = "twilight-flower" # TODO
 		mainProgram = "eqonomize";
-		platforms = ["x86_64-linux"];
+		platforms = lib.platforms.linux;
 	};
 }
