@@ -160,11 +160,12 @@
 		sqlitebrowser
 		syncplay
 		trash-cli
+		unzip
 		uv
 		vita3k
 		vorta
-		# wineWow64Packages.stagingFull # Possibly replace with stable once stable has merged in AF_UNIX support
-		# winetricks
+		wineWow64Packages.staging # Possibly replace with stable once stable has merged in AF_UNIX support
+		winetricks
 		wget
 		xrandr
 		yacreader
@@ -237,8 +238,21 @@
 	#   Setup:
 	#
 	#   ```nu
-	#   $env.WINEPREFIX = $"($env.HOME)/.local/share/wineprefixes/musicbee"
-	#   # TODO: figure out the rest; getting winetricks working right here turned out surprisingly tricky
+	#   # Note: this was slightly crudely adapted from a shell script. Probably we don't actually need to put all these variables under env?
+	#   $env.WINEPREFIX = $env.HOME | path join .local share wineprefixes musicbee
+	#   $env.MUSICBEE_PLUGINS = $env.WINEPREFIX | path join drive_c 'Program Files (x86)' MusicBee Plugins
+	#   with-env {WINEDLLOVERRIDES: 'mscoree,mshtml='} { wineboot -u } # Spin up wine in the prefix
+	#   wine reg add 'HKCU\Software\Wine\DllOverrides' /v winemenubuilder.exe /t REG_SZ /d '' /f # Prevent wineprefix from messing with file associations / menu entries
+	#   winetricks -q dotnet48 xmllite corefonts cjkfonts fontsmooth=rgb # Install dependencies; dotnet48 and xmllite are required, the others are optional to improve display
+	#
+	#   # At this point, iff on hidpi display, set scaling for that. (But initial testing is skipping that part.)
+	#   # Download musicbee installer from https://getmusicbee.com/downloads/ and mprisbee plugin from https://github.com/UrbanCMC/mb_MPRISBee/releases
+	#
+	#   $env.MUSICBEE = $"($env.WINEPREFIX)drive_c/Program Files \(x86\)/MusicBee"
+	#   wine MusicBeeSetup_3_7_Update1.exe /S # S for silent install
+	#   unzip -o mb_MPRISBee.zip -d $env.MUSICBEE_PLUGINS
+	#
+	#   TODO: desktop / library setup
 	#   ```
 
 	# Rust
