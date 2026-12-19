@@ -76,6 +76,11 @@
 				};
 			})
 			(makeAutostartItem {
+				name = "discord";
+				package = discord;
+				appendExtraArgs = [ "--start-minimized" ];
+			})
+			(makeAutostartItem {
 				name = "firefox";
 				package = firefox;
 			})
