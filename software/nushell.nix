@@ -2,14 +2,12 @@
 
 {
 	imports = [
-		./nix-maid.nix
+		./home-manager.nix
 	];
 
 	environment.systemPackages = [pkgs.nushell];
-	users.users.alyssa = {
-		maid = {
-			file.xdg_config."nushell/config.nu".source = ../dotfiles/nushell/config.nu;
-		};
-		shell = pkgs.nushell;
+	users.users.alyssa.shell = pkgs.nushell;
+	home-manager.users.alyssa = {
+		xdg.configFile."nushell/config.nu".source = ../dotfiles/nushell/config.nu;
 	};
 }

@@ -2,11 +2,11 @@
 
 {
 	imports = [
-		./nix-maid.nix
+		./home-manager.nix
 	];
 
 	environment.systemPackages = [pkgs.halloy];
-	users.users.alyssa.maid = {
-		file.xdg_config."halloy/config.toml".source = ../dotfiles/halloy/config.toml;
+	home-manager.users.alyssa = {
+		xdg.configFile."halloy/config.toml".source = ../dotfiles/halloy/config.toml;
 	};
 }

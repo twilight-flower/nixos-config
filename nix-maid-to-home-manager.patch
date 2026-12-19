@@ -1,0 +1,158 @@
+diff --git a/software/fanficfare.nix b/software/fanficfare.nix
+index 5f46399..fbc7972 100644
+--- a/software/fanficfare.nix
++++ b/software/fanficfare.nix
+@@ -2,12 +2,12 @@
+ 
+ {
+ 	imports = [
+-		./nix-maid.nix
++		./home-manager.nix
+ 	];
+ 
+ 	services.flaresolverr.enable = true;
+ 	environment.systemPackages = [pkgs.fanficfare];
+-	users.users.alyssa.maid = {
+-		file.xdg_config."fanficfare/personal.ini".source = ../dotfiles/fanficfare/personal.ini;
++	home-manager.users.alyssa = {
++		xdg.configFile."fanficfare/personal.ini".source = ../dotfiles/fanficfare/personal.ini;
+ 	};
+ }
+diff --git a/software/gallery-dl.nix b/software/gallery-dl.nix
+index f9d909f..17af8b4 100644
+--- a/software/gallery-dl.nix
++++ b/software/gallery-dl.nix
+@@ -2,11 +2,11 @@
+ 
+ {
+ 	imports = [
+-		./nix-maid.nix
++		./home-manager.nix
+ 	];
+ 
+ 	environment.systemPackages = [pkgs.gallery-dl];
+-	users.users.alyssa.maid = {
+-		file.xdg_config."gallery-dl/config.json".source = ../dotfiles/gallery-dl/config.json;
++	home-manager.users.alyssa = {
++		xdg.configFile."gallery-dl/config.json".source = ../dotfiles/gallery-dl/config.json;
+ 	};
+ }
+diff --git a/software/halloy.nix b/software/halloy.nix
+index a927e2c..7bbe4ac 100644
+--- a/software/halloy.nix
++++ b/software/halloy.nix
+@@ -2,11 +2,11 @@
+ 
+ {
+ 	imports = [
+-		./nix-maid.nix
++		./home-manager.nix
+ 	];
+ 
+ 	environment.systemPackages = [pkgs.halloy];
+-	users.users.alyssa.maid = {
+-		file.xdg_config."halloy/config.toml".source = ../dotfiles/halloy/config.toml;
++	home-manager.users.alyssa = {
++		xdg.configFile."halloy/config.toml".source = ../dotfiles/halloy/config.toml;
+ 	};
+ }
+diff --git a/software/home-manager.nix b/software/home-manager.nix
+new file mode 100644
+index 0000000..d1e9365
+--- /dev/null
++++ b/software/home-manager.nix
+@@ -0,0 +1,29 @@
++{...}:
++
++let
++	# The branch must match the NixOS release you're on (check with `nixos-version`):
++	# release-26.05 for 26.05, release-26.11 for 26.11, master for unstable.
++	# To bump the pin, grab the branch's current head with
++	#   git ls-remote https://github.com/nix-community/home-manager refs/heads/release-26.05
++	# and paste it in as `rev`. (`ref` is needed because fetchGit only looks on the default branch otherwise.)
++	home-manager = fetchGit {
++		url = "https://github.com/nix-community/home-manager";
++		ref = "release-26.05";
++		rev = "24f2190587513b9c2f73db112a17844ae912d965";
++	};
++in
++{
++	imports = [
++		(import "${home-manager}/nixos")
++	];
++
++	home-manager = {
++		useGlobalPkgs = true; # Use the system's pkgs (and its allowUnfree) rather than a separate nixpkgs instance
++		useUserPackages = true; # Put home.packages into users.users.<name>.packages rather than ~/.nix-profile
++	};
++
++	home-manager.users.alyssa = {
++		# Same idea as system.stateVersion: set once to the release you started on, then leave it alone.
++		home.stateVersion = "26.05";
++	};
++}
+diff --git a/software/nix-maid.nix b/software/nix-maid.nix
+deleted file mode 100644
+index bcc593f..0000000
+--- a/software/nix-maid.nix
++++ /dev/null
+@@ -1,13 +0,0 @@
+-{...}:
+-
+-let
+-	nix-maid = import (fetchGit {
+-		url = "https://codeberg.org/viperML/nix-maid";
+-		rev = "c2fe209b8bee07195fd0fc5e4379aba0b4b0a055";
+-	});
+-in
+-{
+-	imports = [
+-		nix-maid.nixosModules.default
+-	];
+-}
+diff --git a/software/nushell.nix b/software/nushell.nix
+index f83e904..a86d816 100644
+--- a/software/nushell.nix
++++ b/software/nushell.nix
+@@ -2,14 +2,12 @@
+ 
+ {
+ 	imports = [
+-		./nix-maid.nix
++		./home-manager.nix
+ 	];
+ 
+ 	environment.systemPackages = [pkgs.nushell];
+-	users.users.alyssa = {
+-		maid = {
+-			file.xdg_config."nushell/config.nu".source = ../dotfiles/nushell/config.nu;
+-		};
+-		shell = pkgs.nushell;
++	users.users.alyssa.shell = pkgs.nushell;
++	home-manager.users.alyssa = {
++		xdg.configFile."nushell/config.nu".source = ../dotfiles/nushell/config.nu;
+ 	};
+ }
+diff --git a/software/overrides/vscode.nix b/software/overrides/vscode.nix
+index 827fc05..b9f166c 100644
+--- a/software/overrides/vscode.nix
++++ b/software/overrides/vscode.nix
+@@ -2,7 +2,7 @@
+ 
+ {
+ 	imports = [
+-		../nix-maid.nix
++		../home-manager.nix
+ 	];
+ 
+ 	environment.systemPackages = with pkgs; [
+@@ -34,7 +34,7 @@
+ 		})
+ 	];
+ 
+-	users.users.alyssa.maid = {
+-		file.xdg_config."Code/User/settings.json".source = ../../dotfiles/vscode/settings.json;
++	home-manager.users.alyssa = {
++		xdg.configFile."Code/User/settings.json".source = ../../dotfiles/vscode/settings.json;
+ 	};
+ }

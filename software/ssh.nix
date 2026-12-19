@@ -8,6 +8,6 @@
 		extraConfig = "AddKeysToAgent yes";
 	};
 	environment.variables = {
-		SSH_ASKPASS_REQUIRE = "prefer"; # Use SSH agent
+		SSH_ASKPASS_REQUIRE = "prefer"; # Integrate SSH agent with KWallet
 	};
 }

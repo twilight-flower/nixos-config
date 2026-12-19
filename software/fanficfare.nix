@@ -2,12 +2,12 @@
 
 {
 	imports = [
-		./nix-maid.nix
+		./home-manager.nix
 	];
 
 	services.flaresolverr.enable = true;
 	environment.systemPackages = [pkgs.fanficfare];
-	users.users.alyssa.maid = {
-		file.xdg_config."fanficfare/personal.ini".source = ../dotfiles/fanficfare/personal.ini;
+	home-manager.users.alyssa = {
+		xdg.configFile."fanficfare/personal.ini".source = ../dotfiles/fanficfare/personal.ini;
 	};
 }
