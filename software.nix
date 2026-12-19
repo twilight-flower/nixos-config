@@ -221,6 +221,7 @@
 
 	# crossover (if not beaten to it; see https://github.com/NixOS/nixpkgs/pull/566996)
 	# dolphin-megasync
+	# fanficfare (modern version with camoufox, unlike the nixpkgs version as of 2026-12)
 	# foreign-language-text-reader (...if there's a verifiable legit source in the face of Whatever Is Going On with hapepo23)
 	# kindlegen # (was on nixpkgs in ye olde dayes, got removed when Amazon dropped official support, see about building with the old derivation and the AUR version's archive.org link (or possibly the version from Kindle Previewer?))
 	# kosmos-funorb-launcher

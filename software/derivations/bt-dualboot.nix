@@ -5,7 +5,7 @@
 	python3Packages,
 }:
 
-python3Packages.buildPythonApplication rec {
+python3Packages.buildPythonApplication (finalAttrs: {
 	pname = "bt-dualboot";
 	version = "1.0.1";
 	pyproject = true;
@@ -13,7 +13,7 @@ python3Packages.buildPythonApplication rec {
 	src = fetchFromGitHub {
 		owner = "x2es";
 		repo = "bt-dualboot";
-		tag = "v${version}";
+		tag = "v${finalAttrs.version}";
 		hash = "sha256-/V94RMBseJ1fMe6YaCImHKYmwPzFNE+C5+xoiMj2Vl4=";
 	};
 
@@ -28,13 +28,13 @@ python3Packages.buildPythonApplication rec {
 
 	pythonImportsCheck = [ "bt_dualboot" ];
 
-	meta = with lib; {
+	meta = {
 		description = "Sync Bluetooth for dualboot Linux and Windows";
 		homepage = "https://github.com/x2es/bt-dualboot";
-		license = licenses.mit; # Not included on GitHub for whatever reason, but included on https://pypi.org/project/bt-dualboot/
-		sourceProvenance = [sourceTypes.fromSource];
+		license = lib.licenses.mit; # Not included on GitHub for whatever reason, but included on https://pypi.org/project/bt-dualboot/
+		sourceProvenance = [lib.sourceTypes.fromSource];
 		# maintainers = "twilight-flower" # TODO
 		mainProgram = "bt-dualboot";
-		platforms = platforms.linux;
+		platforms = lib.platforms.linux;
 	};
-}
+})

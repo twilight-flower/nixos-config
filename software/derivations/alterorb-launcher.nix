@@ -20,14 +20,14 @@ let
 		];
 	};
 in
-maven.buildMavenPackage rec {
+maven.buildMavenPackage (finalAttrs: {
 	pname = "alterorb-launcher";
 	version = "3.1.1";
 
 	src = fetchFromGitHub {
 		owner = "alterorb";
 		repo = "launcher";
-		tag = "v${version}";
+		tag = "v${finalAttrs.version}";
 		hash = "sha256-ea90LshTWVxYHhaJNojBSIoeuCoBvCvsp1vOKfRFWYU=";
 	};
 
@@ -56,7 +56,7 @@ maven.buildMavenPackage rec {
 
 		makeWrapper ${jre}/bin/java $out/bin/alterorb-launcher --add-flags "-cp \"$out/share/modules/*\" net.alterorb.launcher.Bootstrap"
 
-		ln -s "${desktop}/share/applications/alterorb-launcher.desktop" "$out/share/applications/alterorb-launcher.desktop"
+		ln -s "${finalAttrs.desktop}/share/applications/alterorb-launcher.desktop" "$out/share/applications/alterorb-launcher.desktop"
 
 		runHook postInstall
 	'';
@@ -71,4 +71,4 @@ maven.buildMavenPackage rec {
 		mainProgram = "alterorb-launcher";
 		platforms = lib.platforms.linux;
 	};
-}
+})
