@@ -22,6 +22,8 @@
 		timeout = 10;
 	};
 
+	boot.kernelParams = [ "ttm.pages_limit=25165824" ]; # 96GiB of TTM-available memory. (Pages are 4KiB apiece.)
+
 	zramSwap.enable = true;
 	services.earlyoom.enable = true;
 
