@@ -38,29 +38,6 @@
 	services.displayManager.plasma-login-manager.enable = true;
 	services.desktopManager.plasma6.enable = true;
 
-	# Disable unwanted software installed with Plasma by default
-	environment.plasma6.excludePackages = with pkgs.kdePackages; [
-		elisa
-		khelpcenter
-		krdp
-		(lib.getBin qttools)
-	];
-
-	# Software installed with Plasma by default which I'm deliberately leaving enabled
-	# ark
-	# baloo-widgets
-	# discover (given an additional dependency)
-	# dolphin
-	# dolphin-plugins
-	# ffmpegthumbs
-	# gwenview # experimental xnview alternative
-	# kate
-	# konsole
-	# okular
-	# plasma-browser-integration
-	# spectacle
-	# qtsensors (given an additional dependency)
-
 	##########################
 	##   Modular software   ##
 	##########################
@@ -212,6 +189,7 @@
 
 		# Installs for integration with other programs
 
+		kdePackages.akonadi-calendar # korganizer
 		kdePackages.audiocd-kio # plasma
 		kdePackages.colord-kde # plasma
 		gcc # rustup
