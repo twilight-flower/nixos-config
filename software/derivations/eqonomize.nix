@@ -7,13 +7,13 @@
 
 stdenv.mkDerivation rec {
 	pname = "eqonomize";
-	version = "1.5.11";
+	version = "1.5.14";
 
 	src = fetchFromGitHub {
 		owner = "Eqonomize";
 		repo = "Eqonomize";
 		tag = "v${version}";
-		hash = "sha256-oSK+d1ZD+RnRudxSMHOK/DGwUl4ovQuy38swRW84HTo=";
+		hash = "sha256-eDAlBFt/fIF6YUc5UJf8O7dlrgc8B3+b8XOAAvxyH9Y=";
 	};
 
 	buildInputs = with qt6; [

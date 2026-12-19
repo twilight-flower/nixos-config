@@ -6,16 +6,16 @@
 
 rustPlatform.buildRustPackage rec {
 	pname = "rib";
-	version = "0.1.1";
+	version = "0.1.4";
 
 	src = fetchFromGitHub {
 		owner = "twilight-flower";
 		repo = "rib";
 		tag = "v${version}";
-		hash = "sha256-sD77R8CK4tJ4DU/oFsZLOHXhpCzABgecM6O+146HesQ=";
+		hash = "sha256-aQvL8MkHaWt947LU4R+we8b0gmuarV4KbfKq3c61rfo=";
 	};
 
-	cargoHash = "sha256-Paz/70vfVqC7+dVqxzd+qrRvSToBOmwkVh8mGg1pVSI=";
+	cargoHash = "sha256-1q29i4ktHy4SI6hd80Tw7amHPj1So0WxaOi2kMGLNPo=";
 
 	meta = with lib; {
 		description = "Lightweight desktop EPUB reader with web-browser-based display";

@@ -27,7 +27,7 @@
 		./software/overrides/vscode.nix # Simple with-extensions override
 
 		# Personal derivations (for cases where they're implemented in modular form and so need import rather than callPackage)
-		./software/derivations/mokuro-reader/module.nix
+		# ./software/derivations/mokuro-reader/module.nix # Outdated, also not that urgently useful
 	];
 
 	#############################
@@ -64,7 +64,7 @@
 	};
 	programs.kclock.enable = true;
 	programs.kdeconnect.enable = true;
-	services.mokuro-reader.enable = true;
+	# services.mokuro-reader.enable = true;
 	programs.nano.enable = true; # Defaults true
 # 	programs.nix-ld.enable = true; # Unsure whether I'll actually use this; enable if a use emerges
 	programs.obs-studio.enable = true;
@@ -234,7 +234,7 @@
 	#############################
 
 	# MusicBee
-	#   Installed via wine (IN PROGRESS; NOT YET WORKING PROPERLY)
+	#   Installed via wine
 	#   Setup:
 	#
 	#   ```nu

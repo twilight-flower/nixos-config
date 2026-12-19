@@ -19,7 +19,6 @@ python3Packages.buildPythonApplication rec {
 
 	build-system = with python3Packages; [ poetry-core ];
 
-	# bt-dualboot runs `reged` from chntpw to read and edit the Windows registry hive
 	makeWrapperArgs = [
 		"--prefix"
 		"PATH"
