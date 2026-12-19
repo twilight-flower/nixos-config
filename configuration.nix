@@ -22,6 +22,9 @@
 		timeout = 10;
 	};
 
+	zramSwap.enable = true;
+	services.earlyoom.enable = true;
+
 	networking.hostName = "alice";
 	networking.networkmanager.enable = true;
 
