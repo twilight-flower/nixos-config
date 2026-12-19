@@ -340,6 +340,7 @@
             "general.autoScroll" = true;
             "general.smoothScroll" = false;
             "places.history.expiration.max_pages" = 2147483647;
+            "widget.gtk.overlay-scrollbars.enabled" = false;
             "widget.use-xdg-desktop-portal.file-picker" = 1;
         };
     };
