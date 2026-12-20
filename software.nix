@@ -1,10 +1,16 @@
-{ lib, pkgs, ... }:
+{ inputs, lib, pkgs, ... }:
 
-# let
-# 	nixos-unstable = import inputs.nixpkgs-unstable { inherit (pkgs.stdenv.hostPlatform) system; config.allowUnfree = true; };
-# in
 {
 	nixpkgs.config.allowUnfree = true;
+
+	nixpkgs.overlays = [
+		(final: prev: {
+			unstable = import inputs.nixpkgs-unstable {
+				inherit (prev.stdenv.hostPlatform) system;
+				inherit (prev) config;
+			};
+		})
+	];
 
 	###################################
 	##   Configured in other files   ##
@@ -205,7 +211,7 @@
 
 		# Unstable
 
-		# nixos-unstable.comfyui # doesn't actually work, because I don't have CUDA. Fixes may merge in from https://github.com/utensils/comfyui-nix/pull/112 given time?
+		# unstable.comfyui # doesn't actually work, because I don't have CUDA. Fixes may merge in from https://github.com/utensils/comfyui-nix/pull/112 given time?
 
 		# Personal derivations
 
