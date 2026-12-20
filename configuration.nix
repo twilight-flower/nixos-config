@@ -24,7 +24,7 @@
 
 	environment.systemPackages = with pkgs; [
 		wget # For use by the VSCode server
-		# waypipe
+		waypipe
 	];
 
 	programs.git = {
