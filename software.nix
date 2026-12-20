@@ -1,7 +1,7 @@
 { lib, pkgs, ... }:
 
 # let
-# 	nixos-unstable = import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/3ec636362e1816bc2f0888fa0fa2c69f1bc9e504.tar.gz") {}; # 2026-01-16
+# 	nixos-unstable = import inputs.nixpkgs-unstable { inherit (pkgs.stdenv.hostPlatform) system; config.allowUnfree = true; };
 # in
 {
 	nixpkgs.config.allowUnfree = true;
@@ -17,6 +17,7 @@
 		./software/firefox.nix
 		./software/gallery-dl.nix
 		./software/halloy.nix
+		./software/home-manager.nix
 		./software/makemkv.nix
 		./software/nushell.nix
 		./software/piper.nix # Only relevant as long as I have a relevantly-configurable mouse

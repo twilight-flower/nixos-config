@@ -1,10 +1,6 @@
 {pkgs, ...}:
 
 {
-	imports = [
-		./home-manager.nix
-	];
-
 	services.flaresolverr.enable = true;
 	environment.systemPackages = [pkgs.fanficfare];
 	home-manager.users.alyssa = {

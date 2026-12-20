@@ -1,10 +1,6 @@
 {pkgs, ...}:
 
 {
-	imports = [
-		./home-manager.nix
-	];
-
 	environment.systemPackages = [pkgs.nushell];
 	users.users.alyssa.shell = pkgs.nushell;
 	home-manager.users.alyssa = {
