@@ -23,11 +23,8 @@
 	# };
 
 	environment.systemPackages = with pkgs; [
-		# Plausibly a bunch of these are removable
-		wget       # generally handy; also needed by VS Code's WSL extension
-		xeyes      # tiny X11 test app
-		mesa-demos # glxinfo / glxgears, for checking OpenGL
-		waypipe    # Wayland-native alternative to X forwarding (needs waypipe on the VM too)
+		wget # For use by the VSCode server
+		# waypipe
 	];
 
 	programs.git = {
