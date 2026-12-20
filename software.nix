@@ -73,9 +73,7 @@
 	programs.kdeconnect.enable = true;
 	# services.mokuro-reader.enable = true;
 	programs.nano.enable = true; # Defaults true
-# 	programs.nix-ld.enable = true; # Unsure whether I'll actually use this; enable if a use emerges
 	programs.obs-studio.enable = true;
-# 	programs.steam.enable = true; # Only set if I actually develop a need for Steam. At that point, check additional relevant options.
 	security.sudo = {
 		enable = true; # Defaults true
 		extraConfig = ''
@@ -93,7 +91,7 @@
 	# Things I grudgingly might need for dev purposes but don't otherwise super want around
 
 	virtualisation.docker.enable = true; # Wiki talks about wrappers around compose, but compose seems already built in with the main package? Might need more testing
-# 	services.lighttpd.enable = true;
+	# services.lighttpd.enable = true;
 
 	#############################
 	##   Nonmodular software   ##
@@ -112,22 +110,22 @@
 		cargo-dist
 		cargo-msrv
 		chromium
+		pkgsRocm.comfyui # doesn't actually work, because I don't have CUDA. Fixes may merge in from https://github.com/utensils/comfyui-nix/pull/112 given time?
 		cyanrip
 		discord
 		discordchatexporter-cli
 		element-desktop
 		featherpad # Consider researching alternatives at some point
 		file
-		freac
 		ghc
 		# ghostty # Experiment with config; might end up replacing Konsole viably, I don't know
-		gimp3 # There's also a gimp3-with-plugins version. Differences are unclear.
+		gimp
 		graphviz
 		halloy
 		handbrake
 		haskell-language-server
 		heroic
-		hugo
+		hugo # Delete once I've migrated my sites off of Hugo dependence
 		hydrus
 		imagemagick
 		inkscape
@@ -211,7 +209,7 @@
 
 		# Unstable
 
-		# unstable.comfyui # doesn't actually work, because I don't have CUDA. Fixes may merge in from https://github.com/utensils/comfyui-nix/pull/112 given time?
+		# Any relevant unstable packages go here
 
 		# Personal derivations
 
