@@ -2,6 +2,7 @@
 	inputs = {
 		nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 		nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
+		camoufox-nix.url = "github:maximoffua/camoufox-nix/3545103b593413600b7933538a75728c073472da"; # Think through trust questions of whether to drop the exact-commit-id implementation here
 		home-manager = {
 			url = "github:nix-community/home-manager/release-26.11";
 			inputs.nixpkgs.follows = "nixpkgs";

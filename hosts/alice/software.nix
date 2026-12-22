@@ -19,7 +19,6 @@
 	imports = [
 		# Software with bundled options I've factored into separate files to make bundling clear
 		../../modules/cdemu.nix
-		../../modules/fanficfare.nix
 		../../modules/firefox.nix
 		../../modules/gallery-dl.nix
 		../../modules/halloy.nix
@@ -30,6 +29,7 @@
 		../../modules/ssh.nix
 
 		# Software with overrides relative to package default
+		../../modules/overrides/fanficfare.nix # More recent version than on nixpkgs
 		../../modules/overrides/vlc.nix # Has makemkv/libmmbd plugged into it
 		../../modules/overrides/vscode.nix # Simple with-extensions override
 
