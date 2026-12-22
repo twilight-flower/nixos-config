@@ -4,41 +4,40 @@
 { config, lib, pkgs, modulesPath, ... }:
 
 {
-	imports =
-		[ (modulesPath + "/installer/scan/not-detected.nix")
-		];
+  imports =
+    [ (modulesPath + "/installer/scan/not-detected.nix")
+    ];
 
-	boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "thunderbolt" "usbhid" "uas" "usb_storage" "sd_mod" "sr_mod" ];
-	boot.initrd.kernelModules = [ ];
-	boot.kernelModules = [ "kvm-amd" ];
-	boot.extraModulePackages = [ ];
+  boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "thunderbolt" "usbhid" "usb_storage" "sr_mod" ];
+  boot.initrd.kernelModules = [ ];
+  boot.kernelModules = [ "kvm-amd" ];
+  boot.extraModulePackages = [ ];
 
-	fileSystems."/" =
-		{ device = "/dev/disk/by-uuid/a7e467a9-5da6-470a-8ea7-558c6fe1a65d";
-			fsType = "btrfs";
-			options = [ "subvol=@" ];
-		};
+  fileSystems."/" =
+    { device = "/dev/disk/by-uuid/a7e467a9-5da6-470a-8ea7-558c6fe1a65d";
+      fsType = "btrfs";
+      options = [ "subvol=@" ];
+    };
 
-	fileSystems."/home" =
-		{ device = "/dev/disk/by-uuid/a7e467a9-5da6-470a-8ea7-558c6fe1a65d";
-			fsType = "btrfs";
-			options = [ "subvol=@home" ];
-		};
+  fileSystems."/home" =
+    { device = "/dev/disk/by-uuid/a7e467a9-5da6-470a-8ea7-558c6fe1a65d";
+      fsType = "btrfs";
+      options = [ "subvol=@home" ];
+    };
 
-	fileSystems."/boot" =
-		{ device = "/dev/disk/by-uuid/5061-76A1";
-			fsType = "vfat";
-			options = [ "fmask=0077" "dmask=0077" ];
-		};
+  fileSystems."/boot" =
+    { device = "/dev/disk/by-uuid/5061-76A1";
+      fsType = "vfat";
+      options = [ "fmask=0077" "dmask=0077" ];
+    };
 
-	fileSystems."/mnt/windows" =
-		{ device = "/dev/disk/by-uuid/B6F2A3A0F2A362FB";
-			fsType = "ntfs3";
-			options = [ "uid=1000" "gid=100" "umask=077" "nofail" ];
-		};
+  fileSystems."/mnt/windows" =
+    { device = "/dev/disk/by-uuid/B6F2A3A0F2A362FB";
+      fsType = "ntfs3";
+    };
 
-	swapDevices = [ ];
+  swapDevices = [ ];
 
-	nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
-	hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
+  nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
+  hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 }

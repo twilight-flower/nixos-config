@@ -3,12 +3,18 @@
 {
 	imports =
 		[
-			./hardware-configuration.nix # Auto-generated via `nixos-generate-config`, plus Windows mount added manually
+			./hardware-configuration.nix # Auto-generated via `nixos-generate-config`
 			./software.nix
 		];
 
 	nix.channel.enable = false;
 	nix.settings.experimental-features = [ "nix-command" "flakes" ];
+
+	fileSystems."/mnt/windows" = {
+		device = "/dev/disk/by-uuid/B6F2A3A0F2A362FB";
+		fsType = "ntfs3";
+		options = [ "uid=1000" "gid=100" "umask=077" "nofail" ];
+	};
 
 	boot.loader = {
 		grub = {
