@@ -8,7 +8,10 @@
 		];
 
 	nix.channel.enable = false;
-	nix.settings.experimental-features = [ "nix-command" "flakes" ];
+	nix.settings = {
+		experimental-features = [ "nix-command" "flakes" ];
+		auto-optimise-store = true;
+	};
 
 	fileSystems."/mnt/windows" = {
 		device = "/dev/disk/by-uuid/B6F2A3A0F2A362FB";
@@ -23,6 +26,7 @@
 			device = "nodev";
 			useOSProber = true;
 			default = "saved";
+			# Claude thinks this config below probably doesn't actually do anything; check and perhaps remove
 			extraConfig = ''
 				video=HDMI-A-1:D video:DP-3:d
 			'';

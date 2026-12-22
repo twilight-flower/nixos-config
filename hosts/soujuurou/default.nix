@@ -13,16 +13,11 @@
 	wsl.ssh-agent.enable = true; # SSH agent and keys passthrough from host
 	wsl.wslConf.automount.options = "metadata,uid=1000,gid=100,umask=022"; # Set host mount permissions to enable ssh config inclusion
 
+	# Consider disabling channel here as on alice, now that flake setup is solid
 	nix.settings = {
 		experimental-features = [ "nix-command" "flakes" ];
-		auto-optimise-store = true; # Save space by hardlinking identical files in the store
+		auto-optimise-store = true;
 	};
-	# nix.gc = {
-	# 	# More aggressive garbage-collection than the default
-	# 	automatic = true;
-	# 	dates = "weekly";
-	# 	options = "--delete-older-than 30d";
-	# };
 
 	networking.hostName = "soujuurou";
 
