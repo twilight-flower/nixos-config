@@ -32,6 +32,9 @@
 
 	networking.hostName = "alice";
 	networking.networkmanager.enable = true;
+	boot.extraModprobeConfig = ''
+		options cfg80211 ieee80211_regdom="US"
+	'';
 
 	time.timeZone = "America/Chicago";
 
@@ -127,7 +130,6 @@
 	};
 
 	# TODO: wireguard config for MEGA VPN
-	# TODO: figure out wireless regdomain config
 
 	# This value determines the NixOS release from which the default
 	# settings for stateful data, like file locations and database versions
