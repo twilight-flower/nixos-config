@@ -13,7 +13,7 @@ git clone git@github.com:twilight-flower/nixos-config.git
 sudo mv /etc/nixos /etc/nixos.bak
 sudo ln -s ~/nixos-config /etc/nixos
 
-# Generate hardware config (if applicable; not needed on WSL, and perhaps elsewhere; neesd to be imported into the associated host's `default.nix` after creation; see `alice` for an example)
+# Generate hardware config (if applicable; not needed on WSL, and perhaps elsewhere; needs to be imported into the associated host's `default.nix` after creation; see `alice` for an example)
 sudo nixos-generate-config --show-hardware-config > ~/nixos-config/hosts/machinename/hardware-configuration.nix
 
 # Build once with explicit pathing to set hostname
