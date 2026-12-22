@@ -244,9 +244,11 @@
 	#   Setup:
 	#
 	#   ```nu
-	#   # Note: this was slightly crudely adapted from a shell script. Probably we don't actually need to put all these variables under env?
 	#   $env.WINEPREFIX = $env.HOME | path join .local share wineprefixes musicbee
-	#   $env.MUSICBEE_PLUGINS = $env.WINEPREFIX | path join drive_c 'Program Files (x86)' MusicBee Plugins
+	#   let musicbee = $env.WINEPREFIX | path join drive_c 'Program Files (x86)' MusicBee
+	#   let musicbee_plugins = $musicbee | path join Plugins
+	#   let musicbee_user_dir = $env.WINEPREFIX | path join drive_c users alyss
+	#
 	#   with-env {WINEDLLOVERRIDES: 'mscoree,mshtml='} { wineboot -u } # Spin up wine in the prefix
 	#   wine reg add 'HKCU\Software\Wine\DllOverrides' /v winemenubuilder.exe /t REG_SZ /d '' /f # Prevent wineprefix from messing with file associations / menu entries
 	#   winetricks -q dotnet48 xmllite corefonts cjkfonts fontsmooth=rgb # Install dependencies; dotnet48 and xmllite are required, the others are optional to improve display
@@ -254,11 +256,14 @@
 	#   # At this point, iff on hidpi display, set scaling for that. (But initial testing is skipping that part.)
 	#   # Download musicbee installer from https://getmusicbee.com/downloads/ and mprisbee plugin from https://github.com/UrbanCMC/mb_MPRISBee/releases
 	#
-	#   $env.MUSICBEE = $"($env.WINEPREFIX)drive_c/Program Files \(x86\)/MusicBee"
 	#   wine MusicBeeSetup_3_7_Update1.exe /S # S for silent install
-	#   unzip -o mb_MPRISBee.zip -d $env.MUSICBEE_PLUGINS
+	#   unzip -o mb_MPRISBee.zip -d $musicbee_plugins
 	#
-	#   TODO: desktop / library setup
+	#   mkdir ($musicbee_user_dir | path join Music MusicBee)
+	#   # At this point, set up MEGA library sync of my MusicBee library into the newly-created library directory
+	#   ln -sT ~/Music ($musicbee_user_dir | path join 'Synced Music')
+	#
+	#   # TODO: CLI and desktop shortcuts for convenient launch
 	#   ```
 
 	# Rust
