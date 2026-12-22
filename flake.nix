@@ -11,7 +11,7 @@
 	outputs = { nixpkgs, ... }@inputs: {
 		nixosConfigurations.alice = nixpkgs.lib.nixosSystem {
 			specialArgs = { inherit inputs; };
-			modules = [ ./configuration.nix ];
+			modules = [ ./hosts/alice ];
 		};
 	};
 }

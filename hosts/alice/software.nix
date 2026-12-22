@@ -18,23 +18,23 @@
 
 	imports = [
 		# Software with bundled options I've factored into separate files to make bundling clear
-		./software/cdemu.nix
-		./software/fanficfare.nix
-		./software/firefox.nix
-		./software/gallery-dl.nix
-		./software/halloy.nix
-		./software/home-manager.nix
-		./software/makemkv.nix
-		./software/nushell.nix
-		./software/piper.nix # Only relevant as long as I have a relevantly-configurable mouse
-		./software/ssh.nix
+		../../modules/cdemu.nix
+		../../modules/fanficfare.nix
+		../../modules/firefox.nix
+		../../modules/gallery-dl.nix
+		../../modules/halloy.nix
+		../../modules/home-manager.nix
+		../../modules/makemkv.nix
+		../../modules/nushell.nix
+		../../modules/piper.nix # Only relevant as long as I have a relevantly-configurable mouse
+		../../modules/ssh.nix
 
 		# Software with overrides relative to package default
-		./software/overrides/vlc.nix # Has makemkv/libmmbd plugged into it
-		./software/overrides/vscode.nix # Simple with-extensions override
+		../../modules/overrides/vlc.nix # Has makemkv/libmmbd plugged into it
+		../../modules/overrides/vscode.nix # Simple with-extensions override
 
 		# Personal derivations (for cases where they're implemented in modular form and so need import rather than callPackage)
-		# ./software/derivations/mokuro-reader/module.nix # Outdated, also not that urgently useful
+		# ../../pkgs/mokuro-reader/module.nix # Outdated, also not that urgently useful
 	];
 
 	#############################
@@ -213,11 +213,11 @@
 
 		# Personal derivations
 
-		(callPackage ./software/derivations/alterorb-launcher.nix {})
-		(callPackage ./software/derivations/bt-dualboot.nix {})
-		(callPackage ./software/derivations/eqonomize.nix {})
-		(callPackage ./software/derivations/grist-desktop.nix {})
-		(callPackage ./software/derivations/rib.nix {})
+		(callPackage ../../pkgs/alterorb-launcher.nix {})
+		(callPackage ../../pkgs/bt-dualboot.nix {})
+		(callPackage ../../pkgs/eqonomize.nix {})
+		(callPackage ../../pkgs/grist-desktop.nix {})
+		(callPackage ../../pkgs/rib.nix {})
 	];
 
 	###############################

@@ -1,4 +1,4 @@
-NixOS config for Alice.
+NixOS configs for my machines. (Just Alice, for now.)
 
 Likely adaptable to other machines given minimal effort. (Although the hardware part will need to be regenerated, and other tweaks may be needed as well.)
 

@@ -136,4 +136,7 @@
 	# Before changing this value read the documentation for this option
 	# (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
 	system.stateVersion = "25.11"; # Did you read the comment?
+
+	# As with system.stateVersion, don't change this without notable good reason (or when moving to a new machine).
+	home-manager.users.alyssa.home.stateVersion = "26.11";
 }
