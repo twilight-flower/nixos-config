@@ -1,8 +1,8 @@
-NixOS configs for my machines. (Just Alice, for now.)
+NixOS configs for my machines.
 
-Likely adaptable to other machines given minimal effort. (Although the hardware part will need to be regenerated, and other tweaks may be needed as well.)
+Likely adaptable to other machines given minimal effort.
 
-To quickly get started on a new machine:
+To quickly get started on a new machine of name `machinename`:
 
 ```sh
 # Clone config
@@ -13,9 +13,12 @@ git clone git@github.com:twilight-flower/nixos-config.git
 sudo mv /etc/nixos /etc/nixos.bak
 sudo ln -s ~/nixos-config /etc/nixos
 
-# Generate hardware config
-sudo nixos-generate-config
+# Generate hardware config (if applicable; not needed on WSL, and perhaps elsewhere; neesd to be imported into the associated host's `default.nix` after creation; see `alice` for an example)
+sudo nixos-generate-config --show-hardware-config > ~/nixos-config/hosts/machinename/hardware-configuration.nix
 
-# Confirm successful build
-sudo nixos-rebuild test
+# Build once with explicit pathing to set hostname
+nixos-rebuild test --sudo --flake ~/nixos-config#machinename
+
+# If everything seems like it's working, switch to the new build, which shouldn't need explicit pathing any more once the hostname is set
+nixos-rebuild switch --sudo
 ```

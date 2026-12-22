@@ -1,6 +1,8 @@
-{ config, lib, pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
+	imports = [ inputs.nixos-wsl.nixosModules.default ];
+
 	nixpkgs.hostPlatform = "x86_64-linux";
 
 	wsl.enable = true;
@@ -21,6 +23,8 @@
 	# 	dates = "weekly";
 	# 	options = "--delete-older-than 30d";
 	# };
+
+	networking.hostName = "soujuurou";
 
 	environment.systemPackages = with pkgs; [
 		wget # For use by the VSCode server
@@ -53,10 +57,6 @@
 				ServerAliveInterval 30
 				UserKnownHostsFile /mnt/c/Users/alyss/.ssh/known_hosts
 		'';
-	};
-
-	environment.shellAliases = {
-		rebuild = "sudo nixos-rebuild switch --flake ~/nixos-config#nixos";
 	};
 
 	# This value determines the NixOS release from which the default
