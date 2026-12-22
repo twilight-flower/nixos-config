@@ -260,8 +260,9 @@
 	#   unzip -o mb_MPRISBee.zip -d $musicbee_plugins
 	#
 	#   mkdir ($musicbee_user_dir | path join Music MusicBee)
-	#   # At this point, set up MEGA library sync of my MusicBee library into the newly-created library directory
 	#   ln -sT ~/Music ($musicbee_user_dir | path join 'Synced Music')
+	#
+	#   # At this point, set up MEGA library sync of my MusicBee library into the newly-created library directory
 	#
 	#   # TODO: CLI and desktop shortcuts for convenient launch
 	#   ```
