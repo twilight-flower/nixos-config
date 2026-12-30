@@ -231,7 +231,7 @@
 	# kindlegen # (was on nixpkgs in ye olde dayes, got removed when Amazon dropped official support, see about building with the old derivation and the AUR version's archive.org link (or possibly the version from Kindle Previewer?))
 	# kosmos-funorb-launcher
 	# lostcity
-	# mpf-check
+	# mpf
 	# rift
 	# tumblr-backup
 
