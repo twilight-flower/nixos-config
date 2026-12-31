@@ -22,6 +22,7 @@
 	networking.hostName = "soujuurou";
 
 	environment.systemPackages = with pkgs; [
+		borgbackup
 		wget # For use by the VSCode server
 		waypipe
 	];
