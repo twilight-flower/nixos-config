@@ -26,10 +26,7 @@
 			device = "nodev";
 			useOSProber = true;
 			default = "saved";
-			# Claude thinks this config below probably doesn't actually do anything; check and perhaps remove
-			extraConfig = ''
-				video=HDMI-A-1:D video:DP-3:d
-			'';
+			gfxmodeEfi = "2560x1440,1920x1080,auto";
 		};
 		efi.canTouchEfiVariables = true;
 		timeout = 10;
