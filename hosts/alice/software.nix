@@ -41,7 +41,6 @@
 	##   Desktop environment   ##
 	#############################
 
-	# Enable SDDM and Plasma
 	services.displayManager.plasma-login-manager.enable = true;
 	services.desktopManager.plasma6.enable = true;
 
@@ -110,7 +109,7 @@
 		cargo-dist
 		cargo-msrv
 		chromium
-		pkgsRocm.comfyui # doesn't actually work, because I don't have CUDA. Fixes may merge in from https://github.com/utensils/comfyui-nix/pull/112 given time?
+		pkgsRocm.comfyui
 		cyanrip
 		discord
 		discordchatexporter-cli
@@ -159,6 +158,7 @@
 		readest
 		redumper
 		ruff
+		ruffle
 		rustup
 		sigil
 		signal-desktop
@@ -209,7 +209,7 @@
 
 		# Unstable
 
-		# Any relevant unstable packages go here
+		unstable.mpf-check
 
 		# Personal derivations
 
